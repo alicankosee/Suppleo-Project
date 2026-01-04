@@ -1,0 +1,587 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3A3F4CD02EAE5526005B6BB8 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 3A3F4CCF2EAE5518005B6BB8 /* .gitignore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3A0F26F42E92AD77000F1652 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A0F26D92E92AD74000F1652 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A0F26E02E92AD74000F1652;
+			remoteInfo = "Suppleo-iOS";
+		};
+		3A0F26FE2E92AD77000F1652 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A0F26D92E92AD74000F1652 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A0F26E02E92AD74000F1652;
+			remoteInfo = "Suppleo-iOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3A0F26E12E92AD74000F1652 /* Suppleo-iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Suppleo-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A0F26F32E92AD77000F1652 /* Suppleo-iOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Suppleo-iOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A0F26FD2E92AD77000F1652 /* Suppleo-iOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Suppleo-iOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A3F4CCF2EAE5518005B6BB8 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3A3F4CCE2EAB9546005B6BB8 /* Exceptions for "Suppleo-iOS" folder in "Suppleo-iOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3A0F26E02E92AD74000F1652 /* Suppleo-iOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3A0F26E32E92AD74000F1652 /* Suppleo-iOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3A3F4CCE2EAB9546005B6BB8 /* Exceptions for "Suppleo-iOS" folder in "Suppleo-iOS" target */,
+			);
+			path = "Suppleo-iOS";
+			sourceTree = "<group>";
+		};
+		3A0F26F62E92AD77000F1652 /* Suppleo-iOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Suppleo-iOSTests";
+			sourceTree = "<group>";
+		};
+		3A0F27002E92AD77000F1652 /* Suppleo-iOSUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Suppleo-iOSUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3A0F26DE2E92AD74000F1652 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A0F26F02E92AD77000F1652 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A0F26FA2E92AD77000F1652 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3A0F26D82E92AD74000F1652 = {
+			isa = PBXGroup;
+			children = (
+				3A3F4CCF2EAE5518005B6BB8 /* .gitignore */,
+				3A0F26E32E92AD74000F1652 /* Suppleo-iOS */,
+				3A0F26F62E92AD77000F1652 /* Suppleo-iOSTests */,
+				3A0F27002E92AD77000F1652 /* Suppleo-iOSUITests */,
+				3A0F26E22E92AD74000F1652 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3A0F26E22E92AD74000F1652 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3A0F26E12E92AD74000F1652 /* Suppleo-iOS.app */,
+				3A0F26F32E92AD77000F1652 /* Suppleo-iOSTests.xctest */,
+				3A0F26FD2E92AD77000F1652 /* Suppleo-iOSUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3A0F26E02E92AD74000F1652 /* Suppleo-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A0F27072E92AD77000F1652 /* Build configuration list for PBXNativeTarget "Suppleo-iOS" */;
+			buildPhases = (
+				3A0F26DD2E92AD74000F1652 /* Sources */,
+				3A0F26DE2E92AD74000F1652 /* Frameworks */,
+				3A0F26DF2E92AD74000F1652 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3A0F26E32E92AD74000F1652 /* Suppleo-iOS */,
+			);
+			name = "Suppleo-iOS";
+			packageProductDependencies = (
+			);
+			productName = "Suppleo-iOS";
+			productReference = 3A0F26E12E92AD74000F1652 /* Suppleo-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3A0F26F22E92AD77000F1652 /* Suppleo-iOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A0F270A2E92AD77000F1652 /* Build configuration list for PBXNativeTarget "Suppleo-iOSTests" */;
+			buildPhases = (
+				3A0F26EF2E92AD77000F1652 /* Sources */,
+				3A0F26F02E92AD77000F1652 /* Frameworks */,
+				3A0F26F12E92AD77000F1652 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A0F26F52E92AD77000F1652 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3A0F26F62E92AD77000F1652 /* Suppleo-iOSTests */,
+			);
+			name = "Suppleo-iOSTests";
+			packageProductDependencies = (
+			);
+			productName = "Suppleo-iOSTests";
+			productReference = 3A0F26F32E92AD77000F1652 /* Suppleo-iOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3A0F26FC2E92AD77000F1652 /* Suppleo-iOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A0F270D2E92AD77000F1652 /* Build configuration list for PBXNativeTarget "Suppleo-iOSUITests" */;
+			buildPhases = (
+				3A0F26F92E92AD77000F1652 /* Sources */,
+				3A0F26FA2E92AD77000F1652 /* Frameworks */,
+				3A0F26FB2E92AD77000F1652 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A0F26FF2E92AD77000F1652 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3A0F27002E92AD77000F1652 /* Suppleo-iOSUITests */,
+			);
+			name = "Suppleo-iOSUITests";
+			packageProductDependencies = (
+			);
+			productName = "Suppleo-iOSUITests";
+			productReference = 3A0F26FD2E92AD77000F1652 /* Suppleo-iOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3A0F26D92E92AD74000F1652 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					3A0F26E02E92AD74000F1652 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					3A0F26F22E92AD77000F1652 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3A0F26E02E92AD74000F1652;
+					};
+					3A0F26FC2E92AD77000F1652 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 3A0F26E02E92AD74000F1652;
+					};
+				};
+			};
+			buildConfigurationList = 3A0F26DC2E92AD74000F1652 /* Build configuration list for PBXProject "Suppleo-iOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3A0F26D82E92AD74000F1652;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3A0F26E22E92AD74000F1652 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3A0F26E02E92AD74000F1652 /* Suppleo-iOS */,
+				3A0F26F22E92AD77000F1652 /* Suppleo-iOSTests */,
+				3A0F26FC2E92AD77000F1652 /* Suppleo-iOSUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3A0F26DF2E92AD74000F1652 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A3F4CD02EAE5526005B6BB8 /* .gitignore in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A0F26F12E92AD77000F1652 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A0F26FB2E92AD77000F1652 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3A0F26DD2E92AD74000F1652 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A0F26EF2E92AD77000F1652 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A0F26F92E92AD77000F1652 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3A0F26F52E92AD77000F1652 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3A0F26E02E92AD74000F1652 /* Suppleo-iOS */;
+			targetProxy = 3A0F26F42E92AD77000F1652 /* PBXContainerItemProxy */;
+		};
+		3A0F26FF2E92AD77000F1652 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3A0F26E02E92AD74000F1652 /* Suppleo-iOS */;
+			targetProxy = 3A0F26FE2E92AD77000F1652 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3A0F27052E92AD77000F1652 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 77Z4RP9325;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3A0F27062E92AD77000F1652 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 77Z4RP9325;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3A0F27082E92AD77000F1652 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77Z4RP9325;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Suppleo-iOS/Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "\"Barkod taramak için kamera iznine ihtiyaç var.\"";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.alicankose.Suppleo-iOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3A0F27092E92AD77000F1652 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77Z4RP9325;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Suppleo-iOS/Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "\"Barkod taramak için kamera iznine ihtiyaç var.\"";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.alicankose.Suppleo-iOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3A0F270B2E92AD77000F1652 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77Z4RP9325;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.alicankose.Suppleo-iOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Suppleo-iOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Suppleo-iOS";
+			};
+			name = Debug;
+		};
+		3A0F270C2E92AD77000F1652 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77Z4RP9325;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.alicankose.Suppleo-iOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Suppleo-iOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Suppleo-iOS";
+			};
+			name = Release;
+		};
+		3A0F270E2E92AD77000F1652 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77Z4RP9325;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.alicankose.Suppleo-iOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Suppleo-iOS";
+			};
+			name = Debug;
+		};
+		3A0F270F2E92AD77000F1652 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 77Z4RP9325;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.alicankose.Suppleo-iOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Suppleo-iOS";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A0F26DC2E92AD74000F1652 /* Build configuration list for PBXProject "Suppleo-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A0F27052E92AD77000F1652 /* Debug */,
+				3A0F27062E92AD77000F1652 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A0F27072E92AD77000F1652 /* Build configuration list for PBXNativeTarget "Suppleo-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A0F27082E92AD77000F1652 /* Debug */,
+				3A0F27092E92AD77000F1652 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A0F270A2E92AD77000F1652 /* Build configuration list for PBXNativeTarget "Suppleo-iOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A0F270B2E92AD77000F1652 /* Debug */,
+				3A0F270C2E92AD77000F1652 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A0F270D2E92AD77000F1652 /* Build configuration list for PBXNativeTarget "Suppleo-iOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A0F270E2E92AD77000F1652 /* Debug */,
+				3A0F270F2E92AD77000F1652 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3A0F26D92E92AD74000F1652 /* Project object */;
+}
